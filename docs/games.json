@@ -124,5 +124,33 @@
     "away_team": "Mustangs U10 Mixed 1",
     "home_score": 8,
     "away_score": 29
+  },
+  {
+    "round": 7,
+    "home_team": "U10 Mixed Defenders",
+    "away_team": "Mustangs U10 Mixed 1",
+    "home_score": 15,
+    "away_score": 24
+  },
+  {
+    "round": 7,
+    "home_team": "U10 Mixed Darlington Dragonflies",
+    "away_team": "Parky Roos U10 Mixed Red",
+    "home_score": 38,
+    "away_score": 16
+  },
+  {
+    "round": 7,
+    "home_team": "Chidlow U10 Avengers",
+    "away_team": "U10 Mixed Darlington Dunkers",
+    "home_score": 22,
+    "away_score": 21
+  },
+  {
+    "round": 7,
+    "home_team": "Parky Roos U10 Mixed Grey",
+    "away_team": "Hills Lions U10 Mixed Wildcats",
+    "home_score": 10,
+    "away_score": 20
   }
 ]

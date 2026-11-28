@@ -2,128 +2,173 @@
   {
     "name": "Noah Seiler",
     "team": "U10 Mixed Darlington Dunkers",
-    "gp": 4,
-    "tp": 46,
+    "gp": 5,
+    "tp": 52,
     "pt1": 8,
-    "pt2": 19,
-    "fouls": 2
+    "pt2": 22,
+    "fouls": 3
   },
   {
     "name": "Flynn Nipperess",
     "team": "Chidlow U10 Avengers",
-    "gp": 2,
-    "tp": 32,
+    "gp": 3,
+    "tp": 42,
     "pt1": 2,
-    "pt2": 15,
-    "fouls": 4
-  },
-  {
-    "name": "Private Player",
-    "team": "U10 Mixed Darlington Dragonflies",
-    "gp": 5,
-    "tp": 28,
-    "pt1": 14,
-    "pt2": 0,
-    "fouls": 0
-  },
-  {
-    "name": "Jax De jong",
-    "team": "Hills Lions U10 Mixed Wildcats",
-    "gp": 4,
-    "tp": 27,
-    "pt1": 3,
-    "pt2": 12,
-    "fouls": 3
+    "pt2": 20,
+    "fouls": 5
   },
   {
     "name": "Hudson Cooper",
     "team": "U10 Mixed Darlington Dragonflies",
-    "gp": 5,
-    "tp": 26,
-    "pt1": 13,
-    "pt2": 6,
+    "gp": 6,
+    "tp": 40,
+    "pt1": 20,
+    "pt2": 8,
+    "fouls": 0
+  },
+  {
+    "name": "Private Player",
+    "team": "U10 Mixed Darlington Dragonflies",
+    "gp": 6,
+    "tp": 32,
+    "pt1": 16,
+    "pt2": 0,
     "fouls": 0
   },
   {
     "name": "Cameron Heath",
     "team": "Hills Lions U10 Mixed Wildcats",
-    "gp": 4,
-    "tp": 26,
-    "pt1": 13,
-    "pt2": 6,
+    "gp": 5,
+    "tp": 32,
+    "pt1": 16,
+    "pt2": 7,
     "fouls": 0
   },
   {
     "name": "Theo Di Rosso",
     "team": "U10 Mixed Darlington Dragonflies",
-    "gp": 5,
-    "tp": 25,
-    "pt1": 1,
-    "pt2": 12,
-    "fouls": 2
-  },
-  {
-    "name": "Hunter Robertson",
-    "team": "Mustangs U10 Mixed 1",
     "gp": 6,
-    "tp": 24,
-    "pt1": 2,
-    "pt2": 11,
-    "fouls": 0
+    "tp": 31,
+    "pt1": 1,
+    "pt2": 15,
+    "fouls": 3
   },
   {
     "name": "Mason Brooks",
     "team": "Mustangs U10 Mixed 1",
-    "gp": 5,
-    "tp": 24,
-    "pt1": 12,
-    "pt2": 5,
+    "gp": 6,
+    "tp": 30,
+    "pt1": 15,
+    "pt2": 6,
     "fouls": 0
   },
   {
-    "name": "Will Rhoades",
+    "name": "Jax De jong",
     "team": "Hills Lions U10 Mixed Wildcats",
-    "gp": 4,
-    "tp": 19,
-    "pt1": 1,
-    "pt2": 9,
-    "fouls": 3
-  },
-  {
-    "name": "Oscar Sutherland",
-    "team": "U10 Mixed Darlington Dunkers",
-    "gp": 4,
-    "tp": 18,
-    "pt1": 4,
-    "pt2": 7,
-    "fouls": 3
-  },
-  {
-    "name": "Finn Warnock",
-    "team": "U10 Mixed Defenders",
-    "gp": 3,
-    "tp": 18,
-    "pt1": 2,
-    "pt2": 8,
-    "fouls": 1
-  },
-  {
-    "name": "Ashton Dewar",
-    "team": "Hills Lions U10 Mixed Wildcats",
-    "gp": 4,
-    "tp": 17,
-    "pt1": 1,
-    "pt2": 8,
-    "fouls": 1
+    "gp": 5,
+    "tp": 29,
+    "pt1": 3,
+    "pt2": 13,
+    "fouls": 4
   },
   {
     "name": "James Cowley",
     "team": "U10 Mixed Darlington Dunkers",
-    "gp": 3,
-    "tp": 17,
+    "gp": 4,
+    "tp": 27,
     "pt1": 7,
-    "pt2": 5,
+    "pt2": 10,
     "fouls": 1
+  },
+  {
+    "name": "Hunter Robertson",
+    "team": "Mustangs U10 Mixed 1",
+    "gp": 7,
+    "tp": 26,
+    "pt1": 2,
+    "pt2": 12,
+    "fouls": 1
+  },
+  {
+    "name": "Finn Warnock",
+    "team": "U10 Mixed Defenders",
+    "gp": 4,
+    "tp": 22,
+    "pt1": 2,
+    "pt2": 10,
+    "fouls": 1
+  },
+  {
+    "name": "Will Rhoades",
+    "team": "Hills Lions U10 Mixed Wildcats",
+    "gp": 5,
+    "tp": 21,
+    "pt1": 1,
+    "pt2": 10,
+    "fouls": 4
+  },
+  {
+    "name": "Will Ditri",
+    "team": "U10 Mixed Darlington Dragonflies",
+    "gp": 4,
+    "tp": 20,
+    "pt1": 10,
+    "pt2": 7,
+    "fouls": 0
+  },
+  {
+    "name": "James Davis",
+    "team": "Parky Roos U10 Mixed Grey",
+    "gp": 3,
+    "tp": 20,
+    "pt1": 10,
+    "pt2": 2,
+    "fouls": 0
+  },
+  {
+    "name": "Ashton Dewar",
+    "team": "Hills Lions U10 Mixed Wildcats",
+    "gp": 5,
+    "tp": 19,
+    "pt1": 1,
+    "pt2": 9,
+    "fouls": 4
+  },
+  {
+    "name": "Oscar Sutherland",
+    "team": "U10 Mixed Darlington Dunkers",
+    "gp": 5,
+    "tp": 19,
+    "pt1": 5,
+    "pt2": 7,
+    "fouls": 6
+  },
+  {
+    "name": "Lincoln Backhouse",
+    "team": "U10 Mixed Darlington Dunkers",
+    "gp": 4,
+    "tp": 18,
+    "pt1": 9,
+    "pt2": 9,
+    "fouls": 0
+  },
+  {
+    "name": "Beau Rose",
+    "team": "Mustangs U10 Mixed 1",
+    "gp": 7,
+    "tp": 17,
+    "pt1": 3,
+    "pt2": 7,
+    "fouls": 2
+  },
+  {
+    "name": "William Collis",
+    "team": "U10 Mixed Darlington Dragonflies",
+    "gp": 6,
+    "tp": 16,
+    "pt1": 8,
+    "pt2": 10,
+    "fouls": 0
   },
   {
     "name": "Leo Wainwright",
@@ -135,102 +180,120 @@
     "fouls": 0
   },
   {
-    "name": "Lincoln Backhouse",
-    "team": "U10 Mixed Darlington Dunkers",
-    "gp": 3,
-    "tp": 16,
-    "pt1": 8,
-    "pt2": 7,
-    "fouls": 0
-  },
-  {
-    "name": "James Davis",
-    "team": "Parky Roos U10 Mixed Grey",
-    "gp": 2,
-    "tp": 16,
-    "pt1": 8,
-    "pt2": 2,
-    "fouls": 0
+    "name": "Torben Sursok",
+    "team": "Mustangs U10 Mixed 1",
+    "gp": 6,
+    "tp": 14,
+    "pt1": 4,
+    "pt2": 5,
+    "fouls": 5
   },
   {
     "name": "Rowan Browarczyk",
     "team": "U10 Mixed Defenders",
-    "gp": 4,
+    "gp": 5,
     "tp": 14,
     "pt1": 7,
     "pt2": 7,
     "fouls": 0
   },
   {
-    "name": "Torben Sursok",
-    "team": "Mustangs U10 Mixed 1",
+    "name": "Cuen Stringer",
+    "team": "U10 Mixed Defenders",
     "gp": 5,
     "tp": 12,
-    "pt1": 4,
-    "pt2": 4,
-    "fouls": 5
+    "pt1": 2,
+    "pt2": 5,
+    "fouls": 1
   },
   {
-    "name": "Will Ditri",
-    "team": "U10 Mixed Darlington Dragonflies",
-    "gp": 3,
+    "name": "Sullivan Henry",
+    "team": "Hills Lions U10 Mixed Wildcats",
+    "gp": 4,
     "tp": 12,
     "pt1": 6,
-    "pt2": 6,
+    "pt2": 4,
     "fouls": 0
   },
   {
     "name": "Ellis Hogg",
     "team": "Hills Lions U10 Mixed Wildcats",
-    "gp": 4,
+    "gp": 5,
     "tp": 11,
     "pt1": 1,
     "pt2": 5,
     "fouls": 0
   },
   {
-    "name": "William Collis",
-    "team": "U10 Mixed Darlington Dragonflies",
-    "gp": 5,
-    "tp": 10,
-    "pt1": 5,
-    "pt2": 6,
-    "fouls": 0
-  },
-  {
-    "name": "Cuen Stringer",
+    "name": "Rhun Hoffman",
     "team": "U10 Mixed Defenders",
-    "gp": 4,
-    "tp": 10,
-    "pt1": 2,
-    "pt2": 4,
-    "fouls": 0
-  },
-  {
-    "name": "Beau Rose",
-    "team": "Mustangs U10 Mixed 1",
-    "gp": 6,
-    "tp": 9,
-    "pt1": 3,
-    "pt2": 3,
-    "fouls": 0
+    "gp": 5,
+    "tp": 11,
+    "pt1": 1,
+    "pt2": 5,
+    "fouls": 8
   },
   {
     "name": "Cooper Lewis",
     "team": "Chidlow U10 Avengers",
-    "gp": 3,
-    "tp": 9,
-    "pt1": 3,
+    "gp": 4,
+    "tp": 11,
+    "pt1": 4,
     "pt2": 1,
-    "fouls": 1
+    "fouls": 5
   },
   {
-    "name": "Sullivan Henry",
-    "team": "Hills Lions U10 Mixed Wildcats",
+    "name": "Bailey Spicer",
+    "team": "U10 Mixed Darlington Dunkers",
+    "gp": 4,
+    "tp": 10,
+    "pt1": 5,
+    "pt2": 0,
+    "fouls": 0
+  },
+  {
+    "name": "Blake Davies",
+    "team": "Parky Roos U10 Mixed Grey",
+    "gp": 3,
+    "tp": 9,
+    "pt1": 1,
+    "pt2": 4,
+    "fouls": 2
+  },
+  {
+    "name": "Thomas Davis",
+    "team": "Parky Roos U10 Mixed Red",
+    "gp": 6,
+    "tp": 8,
+    "pt1": 4,
+    "pt2": 4,
+    "fouls": 0
+  },
+  {
+    "name": "Carter Moulds",
+    "team": "Chidlow U10 Avengers",
+    "gp": 4,
+    "tp": 8,
+    "pt1": 4,
+    "pt2": 1,
+    "fouls": 0
+  },
+  {
+    "name": "Oliver Chester",
+    "team": "Chidlow U10 Avengers",
+    "gp": 4,
+    "tp": 8,
+    "pt1": 4,
+    "pt2": 9,
+    "fouls": 0
+  },
+  {
+    "name": "Jimmy Gribben",
+    "team": "Parky Roos U10 Mixed Grey",
     "gp": 3,
     "tp": 8,
     "pt1": 4,
-    "pt2": 3,
+    "pt2": 5,
     "fouls": 0
   },
   {
@@ -243,18 +306,9 @@
     "fouls": 0
   },
   {
-    "name": "Bailey Spicer",
-    "team": "U10 Mixed Darlington Dunkers",
-    "gp": 3,
-    "tp": 8,
-    "pt1": 4,
-    "pt2": 0,
-    "fouls": 0
-  },
-  {
-    "name": "Jimmy Gribben",
+    "name": "Tom Marriott",
     "team": "Parky Roos U10 Mixed Grey",
-    "gp": 2,
+    "gp": 3,
     "tp": 8,
     "pt1": 4,
     "pt2": 3,
@@ -270,39 +324,48 @@
     "fouls": 0
   },
   {
-    "name": "Rhun Hoffman",
-    "team": "U10 Mixed Defenders",
-    "gp": 4,
+    "name": "Olly Pernechele",
+    "team": "Mustangs U10 Mixed 1",
+    "gp": 6,
     "tp": 7,
     "pt1": 1,
     "pt2": 3,
-    "fouls": 8
+    "fouls": 5
   },
   {
     "name": "Theo Sapwell",
     "team": "Parky Roos U10 Mixed Red",
+    "gp": 6,
+    "tp": 7,
+    "pt1": 1,
+    "pt2": 3,
+    "fouls": 7
+  },
+  {
+    "name": "Oscar Reece",
+    "team": "Parky Roos U10 Mixed Red",
+    "gp": 5,
+    "tp": 7,
+    "pt1": 1,
+    "pt2": 3,
+    "fouls": 7
+  },
+  {
+    "name": "CHRISTIAN HOESLE",
+    "team": "Parky Roos U10 Mixed Grey",
+    "gp": 3,
+    "tp": 7,
+    "pt1": 1,
+    "pt2": 3,
+    "fouls": 0
+  },
+  {
+    "name": "Finn Harris",
+    "team": "U10 Mixed Defenders",
     "gp": 5,
     "tp": 6,
     "pt1": 3,
-    "pt2": 7,
-    "fouls": 0
-  },
-  {
-    "name": "Carter Moulds",
-    "team": "Chidlow U10 Avengers",
-    "gp": 3,
-    "tp": 6,
-    "pt1": 3,
-    "pt2": 1,
-    "fouls": 0
-  },
-  {
-    "name": "Oliver Chester",
-    "team": "Chidlow U10 Avengers",
-    "gp": 3,
-    "tp": 6,
-    "pt1": 3,
-    "pt2": 5,
+    "pt2": 0,
     "fouls": 0
   },
   {
@@ -315,82 +378,46 @@
     "fouls": 0
   },
   {
-    "name": "CHRISTIAN HOESLE",
-    "team": "Parky Roos U10 Mixed Grey",
-    "gp": 2,
-    "tp": 6,
-    "pt1": 3,
-    "pt2": 0,
+    "name": "Hudson Delich",
+    "team": "Hills Lions U10 Mixed Wildcats",
+    "gp": 4,
+    "tp": 4,
+    "pt1": 2,
+    "pt2": 4,
     "fouls": 0
   },
   {
-    "name": "Blake Davies",
-    "team": "Parky Roos U10 Mixed Grey",
-    "gp": 2,
-    "tp": 6,
-    "pt1": 3,
-    "pt2": 0,
+    "name": "Tyler McCarthy",
+    "team": "Chidlow U10 Avengers",
+    "gp": 4,
+    "tp": 4,
+    "pt1": 2,
+    "pt2": 1,
     "fouls": 0
-  },
-  {
-    "name": "Tom Marriott",
-    "team": "Parky Roos U10 Mixed Grey",
-    "gp": 2,
-    "tp": 6,
-    "pt1": 3,
-    "pt2": 2,
-    "fouls": 0
-  },
-  {
-    "name": "Olly Pernechele",
-    "team": "Mustangs U10 Mixed 1",
-    "gp": 5,
-    "tp": 5,
-    "pt1": 1,
-    "pt2": 2,
-    "fouls": 4
   },
   {
     "name": "Elliot Sapwell",
     "team": "Parky Roos U10 Mixed Red",
-    "gp": 5,
-    "tp": 5,
-    "pt1": 1,
-    "pt2": 2,
-    "fouls": 7
-  },
-  {
-    "name": "Oscar Reece",
-    "team": "Parky Roos U10 Mixed Red",
-    "gp": 4,
-    "tp": 5,
-    "pt1": 1,
-    "pt2": 2,
-    "fouls": 5
-  },
-  {
-    "name": "Finn Harris",
-    "team": "U10 Mixed Defenders",
-    "gp": 4,
-    "tp": 4,
-    "pt1": 2,
+    "gp": 1,
+    "tp": 2,
+    "pt1": 7,
     "pt2": 0,
     "fouls": 0
   },
   {
-    "name": "Ondre Jackson",
-    "team": "Chidlow U10 Avengers",
-    "gp": 1,
-    "tp": 4,
+    "name": "Liam Whitehurst",
+    "team": "Parky Roos U10 Mixed Red",
+    "gp": 2,
+    "tp": 2,
     "pt1": 0,
     "pt2": 0,
     "fouls": 0
   },
   {
-    "name": "Thomas Davis",
+    "name": "Jesse Bethune",
     "team": "Parky Roos U10 Mixed Red",
     "gp": 2,
-    "tp": 3,
+    "tp": 2,
     "pt1": 0,
     "pt2": 0,
     "fouls": 0
